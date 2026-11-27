@@ -80,7 +80,10 @@ WORKDIR ${B19_HOME}
 
 USER 0
 
-COPY .container/base/    /
+COPY .container/base/build.d/ /build.d/
+COPY --chown=${B19_UID}:${B19_GID} .container/base/deps/ /deps/
+COPY .container/base/locale/ /locale/
+COPY .container/base/tools.d/ /tools.d/
 COPY --from=b19-python-builder      /export             /
 
 RUN --mount=type=bind,from=fetch,source=.,target=/fetch                                             \
@@ -95,7 +98,7 @@ USER ${B19_UID}
 
 COPY .container/user/build.d/      /build.d/
 COPY .container/user/command.d/    /command.d/
-COPY .container/user/deps/         /deps/
+COPY --chown=${B19_UID}:${B19_GID} .container/user/deps/ /deps/
 COPY .container/user/entrypoint.d/ /entrypoint.d/
 COPY --chown=${B19_UID}:${B19_GID} .container/user/test.d/ /test.d/
 
