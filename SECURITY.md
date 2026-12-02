@@ -72,3 +72,5 @@ depends on an upstream release, or the advisory does not apply to this project):
 | [CVE-2026-11940](https://nvd.nist.gov/vuln/detail/CVE-2026-11940) | blocked by upstream |
 | [CVE-2026-11972](https://nvd.nist.gov/vuln/detail/CVE-2026-11972) | blocked by upstream |
 | [CVE-2026-119170](https://nvd.nist.gov/vuln/detail/CVE-2026-119170) | blocked by upstream |
+| [KSV-0021](https://osv.dev/vulnerability/KSV-0021) | by design, generated charts run in group 0 so b19 images start under any uid |
+| [KSV-0116](https://osv.dev/vulnerability/KSV-0116) | by design, generated charts run in group 0 so b19 images start under any uid |
