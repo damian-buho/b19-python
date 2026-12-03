@@ -24,7 +24,7 @@ keywords:
   - pip
 dependencies:
   - name: projectfile
-    version: 0.5.0
+    version: 0.6.0
     repository: oci://kiota.ch/projectfile/charts
 annotations:
   artifacthub.io/images: |
