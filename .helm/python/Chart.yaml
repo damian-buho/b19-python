@@ -10,8 +10,8 @@ apiVersion: v2
 name: python
 description: Community-maintained distribution of CPython based on B19/Ubuntu
 type: application
-version: 0.11.12
-appVersion: 0.11.12
+version: 0.12.0
+appVersion: 0.12.0
 kubeVersion: '>=1.30.0-0'
 sources:
   - https://github.com/damian-buho/b19-python
@@ -29,5 +29,5 @@ dependencies:
 annotations:
   artifacthub.io/images: |
     - name: python
-      image: docker.io/damianbuho/b19-python:0.11.12-py3.15
+      image: docker.io/damianbuho/b19-python:0.12.0-py3.15
   artifacthub.io/license: MIT
