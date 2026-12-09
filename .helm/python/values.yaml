@@ -13,7 +13,7 @@ projectfile:
     # primary ref of org.projectfile.sinks
     repository: docker.io/damianbuho/b19-python
     # identity.version
-    tag: 0.12.1-py3.15
+    tag: 0.12.2-py3.15
     digest: ""
   # implicit unit
   shape: singleton
