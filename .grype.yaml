@@ -16,5 +16,6 @@ ignore:
   # tarfile opened in streaming mode mishandles EOF
   # https://nvd.nist.gov/vuln/detail/CVE-2026-11972
   - vulnerability: CVE-2026-11972  # blocked by upstream
+  # Regression in FIPS enforcement of hash algorithms affecting only Python 3.14.10
   # https://nvd.nist.gov/vuln/detail/CVE-2026-119170
   - vulnerability: CVE-2026-119170  # blocked by upstream
