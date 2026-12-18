@@ -31,5 +31,5 @@ keywords:
   - uv
   - venv
   - pip
-version: 0.12.4
-date-released: "2026-12-15"
+version: 0.12.5
+date-released: "2026-12-18"
